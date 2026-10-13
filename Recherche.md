@@ -1,1 +1,6 @@
 # Recherche
+## Existance : 
+Oui ça existe deja (**[TSH -06F Intégré Circuit Testeur](https://www.amazon.fr/06F-Int%C3%A9gr%C3%A9-Circuit-Testeur-Identification/dp/B0F1FCW8Y3/ref=sr_1_6?sr=8-6)** entre 65 et 40€ sur amazon)
+
+[ici](https://www.amazon.fr/Testeur-Circuit-Int%C3%A9gr%C3%A9-TES200-S%C3%A9rie/dp/B0HL4FGM5L/ref=sr_1_40?sr=8-40) sous l'état de prototype.
+## Techonologie possible 
