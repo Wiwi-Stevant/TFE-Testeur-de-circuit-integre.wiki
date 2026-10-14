@@ -2,6 +2,8 @@
 ## Présentation et contexte : 
 
 ## Besoins du projet : 
+- facilité l'identification des circuit intégré
+- repéré les puces defectueuses
 
 ## Resultat attendu : 
 
