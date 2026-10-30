@@ -10,3 +10,9 @@ Oui ça existe deja (**[TSH -06F Intégré Circuit Testeur](https://www.amazon.f
 
 ## Techonologie possible 
 
+## idées supp : 
+- tester circuit integré
+- tester pi pico
+- testeur de resistance 
+- systeme d'inventaire pour l'EPHEC
+- surveillance du stoque et de l'état du materiel pour apres les labos
