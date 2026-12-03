@@ -11,8 +11,16 @@ Oui ça existe deja (**[TSH -06F Intégré Circuit Testeur](https://www.amazon.f
 - https://youtu.be/ZwsfobuZaUE
 - https://fr.scribd.com/document/726087662/Electronique-Pratique-096-1986-09
 - [text](https://felixpopineau.blogspot.com/2019/01/testeur-de-composants-testeur-de.html)
+- [github](https://github.com/LS120nz/OD-PT74-IC-Tester/blob/main/docs/guides/getting-started.md)
 
 ## Techonologie possible 
+zero insertion force pour pouvoir mettre n'importe quel puce
+
+detection :  
+- faire des tdv pour chaque puce puis comparer les output au tdv  
+ou  
+- detection d'image (prendre une photo dans des condition optimal)  
+
 
 ## idées supp : 
 - tester circuit integré
@@ -20,3 +28,8 @@ Oui ça existe deja (**[TSH -06F Intégré Circuit Testeur](https://www.amazon.f
 - testeur de resistance 
 - systeme d'inventaire pour l'EPHEC
 - surveillance du stoque et de l'état du materiel pour apres les labos
+
+## materiel : 
+- esp32 (le quel ?)
+- support ZIF pour brancher les puces
+- LCD
