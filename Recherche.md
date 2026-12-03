@@ -10,6 +10,7 @@ Oui ça existe deja (**[TSH -06F Intégré Circuit Testeur](https://www.amazon.f
 ## Tutos : 
 - https://youtu.be/ZwsfobuZaUE
 - https://fr.scribd.com/document/726087662/Electronique-Pratique-096-1986-09
+- [text](https://felixpopineau.blogspot.com/2019/01/testeur-de-composants-testeur-de.html)
 
 ## Techonologie possible 
 
